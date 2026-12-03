@@ -260,7 +260,7 @@ const MEETINGS=[{"date":"2026-11-04","label":"2026-11-04 AI行业趋势与拓新
 // ====== 潜客线索数据（由定时任务每周自动追加，按 batch 批次累积保留） ======
 const LEAD_STATUSES=["未跟进","已分配","初步接触","方案对接","测试上量","签约成交","暂缓"];
 const LEAD_STATUS_COLORS={"未跟进":"#f3f4f6|#6b7280","已分配":"#dbeafe|#1e40af","初步接触":"#fef3c7|#92400e","方案对接":"#fed7aa|#9a3412","测试上量":"#d1fae5|#065f46","签约成交":"#ede9fe|#5b21b6","暂缓":"#f3f4f6|#9ca3af"};
-const LEADS=[
+const LEADS=const LEADS=[
 {batch:"2026-07-29",company:"一目科技",industry:"具身智能/机器人触觉传感",round:"E轮",funding:"2026 Q3 · 超10亿元",aiNeed:"机器人多模态感知与规划决策需大模型推理能力支撑",contact:"未公开",source:"北京日报",owner:"",status:"未跟进"},
 {batch:"2026-07-29",company:"江行智能",industry:"物理AI/边缘智能",round:"C/D轮",funding:"2026 Q2 · 数亿元",aiNeed:"边缘端AI推理与工业场景大模型部署需MaaS支撑",contact:"www.jiangxingai.com",source:"投资界",owner:"",status:"未跟进"},
 {batch:"2026-07-29",company:"跃盟科技",industry:"人力资源/AI员工平台",round:"C轮",funding:"2026 Q2 · 数亿元",aiNeed:"AI员工/智能体需大模型API驱动对话、任务规划与决策",contact:"www.deepleaper.com",source:"投资界",owner:"",status:"未跟进"},
@@ -302,8 +302,24 @@ const LEADS=[
 {batch:"2026-11-30",company:"店小秘",industry:"跨境电商SaaS",round:"D轮",funding:"2022 Q3 · 1.1亿美元",aiNeed:"跨境多语言客服、选品洞察与商品内容生成需大模型翻译、对话与内容生成能力",contact:"dianxiaomi.com",source:"证券时报 https://www.stcn.com/article/detail/664140.html",owner:"",status:"未跟进"},
 {batch:"2026-11-30",company:"智齿科技",industry:"智能客服/联络中心",round:"D轮",funding:"2022 Q1 · 1亿美元",aiNeed:"全渠道智能客服、语音外呼与坐席辅助需大模型驱动的自然语言理解与生成",contact:"zhichi.com",source:"投资界 https://m.pedaily.cn/news/486459",owner:"",status:"未跟进"},
 {batch:"2026-11-30",company:"来也科技",industry:"RPA/企业流程自动化",round:"C++轮",funding:"2022 Q2 · 7000万美元",aiNeed:"智能文档处理与对话式AI流程自动化需大模型理解非结构化文档并驱动Agent执行",contact:"laiye.com",source:"36氪 https://m.36kr.com/p/1703897295388678",owner:"",status:"未跟进"},
-{batch:"2026-11-30",company:"魔珐科技",industry:"数字人/AIGC内容",round:"C轮",funding:"2022 Q2 · 1.1亿美元",aiNeed:"虚拟人实时对话驱动与直播内容生成需大模型多模态与语音合成API",contact:"xmov.ai",source:"界面新闻 https://m.jiemian.com/article/7299087.html",owner:"",status:"未跟进"}
-];
+{batch:"2026-11-30",company:"魔珐科技",industry:"数字人/AIGC内容",round:"C轮",funding:"2022 Q2 · 1.1亿美元",aiNeed:"虚拟人实时对话驱动与直播内容生成需大模型多模态与语音合成API",contact:"xmov.ai",source:"界面新闻 https://m.jiemian.com/article/7299087.html",owner:"",status:"未跟进"},
+{batch:"2026-12-03",company:"Moka",industry:"企业服务/HR SaaS",round:"E轮",funding:"2026年11月 · 金额未公开",aiNeed:"AI招聘面试、人才画像与简历解析需外采大模型API与语音识别能力，招聘流程智能化是其募资主投方向",contact:"mokahr.com",source:"网易财经 https://www.163.com/dy/article/LCLJHFP80552XW84.html",owner:"",status:"未跟进"},
+{batch:"2026-12-03",company:"小码王",industry:"教育/少儿AI编程",round:"D轮",funding:"2025年7月 · 数亿元人民币",aiNeed:"引入AI智能体与生成式模型做课件与案例自动生成、学员问答辅导及代码纠错，属典型长文本加代码生成API外采需求",contact:"xiaomawang.com",source:"界面新闻 https://m.jiemian.com/article/13036130.html",owner:"",status:"未跟进"},
+{batch:"2026-12-03",company:"帷幄",industry:"零售数智化/企业级AIOS",round:"C3轮",funding:"2026年7月 · 4000万美元（C轮累计破1亿美元）",aiNeed:"打造全球企业级AIOS与世界模型，零售运营洞察、商品内容生成与门店对话助手需大量调用多模态大模型API",contact:"meetwhale.com",source:"投资界 https://m.pedaily.cn/news/566315",owner:"",status:"未跟进"},
+{batch:"2026-12-03",company:"数说故事",industry:"数据智能/AI营销科技",round:"Pre-IPO战略轮",funding:"2026年6月 · 亿元级",aiNeed:"建设企业级世界模型与多智能体系统，消费洞察与营销内容生成需在自建模型之外外采通用大模型API底座",contact:"datastory.com.cn",source:"新浪财经 https://finance.sina.com.cn/stock/hkstock/hkzmt/2026-06-16/doc-inicqxfn9466497.shtml",owner:"",status:"未跟进"},
+{batch:"2026-12-03",company:"中科闻歌",industry:"企业级决策智能/NLP",round:"D轮（已港交所上市）",funding:"2026年6月 · 金额未公开",aiNeed:"企业决策大模型落地场景中，长文档解析、多轮分析问答与行业报告自动生成需外采通用大模型API",contact:"www.venustech.com.cn",source:"新浪财经 https://finance.sina.com.cn/roll/2026-06-26/doc-iniesvka5306388.shtml",owner:"",status:"未跟进"},
+{batch:"2026-12-03",company:"佳量脑科学",industry:"医疗科技/脑机接口",round:"C轮及D轮",funding:"2026年9月 · 数亿元人民币（两轮累计）",aiNeed:"脑疾病诊疗数据解析、临床文档生成与海外注册资料撰写需大模型API辅助，自研聚焦神经算法故通用语言模型外采意愿强",contact:"genlight.com",source:"启明创投 https://www.qimingvc.com/cn/news/",owner:"",status:"未跟进"},
+{batch:"2026-12-03",company:"蘑菇物联",industry:"工业AI/物联网",round:"C轮（含C1、C2，累计近2亿元）",funding:"2026年9月 · 近亿元（C2轮）",aiNeed:"AI云智控与数智能源托管需自然语言运维指令解析、设备故障诊断知识库问答与能耗报告自动生成",contact:"mogulinker.com",source:"科创板日报 https://www.chinastarmarket.cn/detail/2473585",owner:"",status:"未跟进"},
+{batch:"2026-12-03",company:"法奥机器人",industry:"工业制造/协作机器人",round:"C+轮及D轮",funding:"2026年10月 · 合计近10亿元人民币",aiNeed:"开发者生态侧需外采通用大模型：自然语言编程机器人任务、手册交付文档知识库问答、售前方案与标书生成",contact:"franka-robotics.cn",source:"投资界 https://m.pedaily.cn/news/570477",owner:"",status:"未跟进"},
+{batch:"2026-12-03",company:"聚时科技",industry:"工业制造/半导体检测",round:"C轮",funding:"2026年11月 · 数亿元人民币",aiNeed:"半导体缺陷检测与AI良率分析需自然语言交互式问数、缺陷报告自动解读与工程师Copilot问答",contact:"matrixtime.com",source:"科创板日报 https://www.chinastarmarket.cn/detail/2527245",owner:"",status:"未跟进"},
+{batch:"2026-12-03",company:"易成创新",industry:"工业制造/无人运输车",round:"C轮",funding:"2026年11月 · 2亿元人民币",aiNeed:"面向工厂仓储园区的调度大脑需大模型做自然语言任务指令解析、多车编排、运维告警归因与车队运营日报生成",contact:"echiev.com",source:"财联社 https://www.cls.cn/detail/2527891",owner:"",status:"未跟进"},
+{batch:"2026-12-03",company:"蓝点触控",industry:"工业制造/机器人传感器",round:"D3轮",funding:"2026年11月 · 数亿元人民币",aiNeed:"已布局算法与数据服务但语言层薄弱，传感器选型与故障诊断知识库问答、标定调参Copilot及售前技术文档生成需外采大模型",contact:"link-touch.com",source:"科创板日报 https://www.chinastarmarket.cn/detail/2538325",owner:"",status:"未跟进"},
+{batch:"2026-12-03",company:"赛那德",industry:"物流供应链/具身智能",round:"C轮",funding:"2026年6月 · 3亿元人民币",aiNeed:"调度与作业规划层需大模型做自然语言指令解析、异常处置决策建议及与WMS/ERP的语义映射与运营报告生成",contact:"senad.ai",source:"亿欧 https://www.iyiou.com/news/202606251133617",owner:"",status:"未跟进"},
+{batch:"2026-12-03",company:"白犀牛",industry:"物流供应链/L4无人配送",round:"C2轮",funding:"2026年10月 · 金额未公开（C轮累计1亿美元）",aiNeed:"端到端驾驶模型自研，但调度运营、客服问答、异常处置SOP问答与运营报表对账等上层语义层更可能采购第三方大模型API",contact:"rino.ai",source:"凤凰网 https://finance.ifeng.com/c/8x3dy0az3Np",owner:"",status:"未跟进"},
+{batch:"2026-12-03",company:"泛鼎国际",industry:"跨境电商/全球供应链",round:"C轮",funding:"2025年4月 · 数千万美元",aiNeed:"海外仓与供应链运营涉及选品文案生成、多语种客服与工单处理、运营报告自动化，是多语种大模型API的典型采购方",contact:"panexwd.com",source:"亿欧 https://www.iyiou.com/news/202504241096291",owner:"",status:"未跟进"},
+{batch:"2026-12-03",company:"乐言科技",industry:"电商/智能客服SaaS",round:"D轮",funding:"2021年4月 · 数亿元",aiNeed:"电商智能客服与虚拟导购需持续调用对话大模型API，自身聚焦客服SaaS产品化，通用模型外采比例高",contact:"leyuan.ai",source:"凤凰网 https://i.ifeng.com/c/85lGes2BniY",owner:"",status:"未跟进"},
+{batch:"2026-12-03",company:"亮亮视野",industry:"智能硬件/AR眼镜",round:"C+轮",funding:"2026年9月 · 超3亿元人民币",aiNeed:"AR眼镜第一视角平台需语音交互与实时场景理解，通用多模态大模型API是其补齐能力栈的合理路径",contact:"www.liangliangvision.com",source:"腾讯网 https://news.qq.com/rain/a/20260908A0CX6J00",owner:"",status:"未跟进"},
+{batch:"2026-12-03",company:"地瓜机器人",industry:"机器人/具身智能",round:"C轮",funding:"2026年9月 · 4亿美元",aiNeed:"机器人本体与开发者生态面向第三方应用，需大模型做自然语言编程、任务规划与人机交互对话",contact:"www.d-robotics.cc",source:"科创板日报 https://www.chinastarmarket.cn/detail/2486320",owner:"",status:"未跟进"}];
 // ====== 潜客数据结束 ======
 
 let currentWeek=0;
